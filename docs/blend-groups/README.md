@@ -29,6 +29,7 @@
     - [Example 9](#example-9)
     - [Example 10](#example-10)
     - [Example 11](#example-11)
+    - [Example 12](#example-12)
 - [Notes](#notes)
 
 ## Quirks
@@ -350,7 +351,7 @@ than the length of the first target segment.
 
 The first thing to note that the parametric distances on the source paths have not changed significantly.
 One would perhaps hope compared to the original regime point **Y**'s parametric distance might have advanced beyond
-the parametric distance (0.3038) of point **B** on the target path, but is hasn't. This potentially rules out a
+the parametric distance (0.3038) of point **B** on the target path, but it hasn't. This potentially rules out a
 simple linear sweep assignment approach based on parametric distances.
 
 A linear sweep might make a note of **B**'s target parametric distance and then loop
@@ -478,7 +479,18 @@ even though the intermediate steps are less than aesthetically pleasing
 This example suggests that the order in which the vertices are defined in the file is more important
 than their relative spacial locations.
 
-##### Example 11
+#### Example 11
+
+In this example we introduce a new point halfway along the first segment of the source path. The
+additional point gets mapped onto the first segment of the target. Calculations would imply that the
+points get inserted at the parametric distances 0.34, 0.67 and 0.73. The last two points correspond to
+**X'** and **Y'** in [Example 1](#example-1). The position of the first point however doesn't appear to
+matter as long as it is in the interval (0, 0.67) since we are interpolating between two straight line
+segments.
+
+![Blend Group Polyline](./media/polyline-with-additional-point-on-first-segment.svg)
+
+#### Example 12
 
 In this example we simplify the paths to examine what happens when !AWViewer is required to split
 a Bézier segment. Consider the two cases below,
