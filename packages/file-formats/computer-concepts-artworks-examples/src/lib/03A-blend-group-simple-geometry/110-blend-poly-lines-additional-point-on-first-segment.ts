@@ -37,7 +37,7 @@ import { createBlendedPathRecordsWithWeights } from '../simulated-blend-group.js
 
 const GROUP_0_START_PATH = createPath([
   pathMoveTo(100_000, 100_000, ARTWORKS_PATH_TAG_BIT_31),
-  pathLineTo(100_000, 200_000), // Extra point compared to original geometry
+  pathLineTo(100_000, 250_000), // Extra point compared to original geometry
   pathLineTo(100_000, 400_000),
   pathLineTo(120_000, 416_000),
   pathLineTo(150_000, 300_000),
@@ -70,7 +70,7 @@ export default createArtworks(
     endPath: GROUP_0_END_PATH,
     endWeights: [
       [],
-      [0.22, 0.67, 0.73], // calculated [0.2245, 0.6735, 0.7310]
+      [0.34, 0.67, 0.73], // calculated [0.3368, 0.6735, 0.7310]
       [],
       [0.92], // calculated  [0.9197]
       [],
